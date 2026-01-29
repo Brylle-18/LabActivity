@@ -1,0 +1,13 @@
+1. Explain the overall design of your program and justify why you chose this particular class structure and set of user-defined methods.
+      The function of my program is to get a students info and displaying them afterwards or in other words record their statuses. I chose to create this program to simply 
+remember the students and store their information and recycling them for my future programs. Also the practicality this programs contains is essential for my coding development.
+
+2. Describe how user input is handled in your program and discuss the role of exception handling (try–except) in preventing incorrect or unexpected behavior.
+      First the program ask for the choice of the user from 1-6, after the user input their choice the program now executes the corresponding method of the choice chosen. 
+The program now accepts the proper input of the user, if the user mistyped for example the program ask for the name then the user typed a number the error handling then notify 
+the user to input the proper value instead of terminating the whole program.
+
+3. Identify one limitation of your current implementation and explain how it could be improved using additional OOP concepts or better error handling.
+        The limitation I can potentially consider is the display tab and the proper wording of the user inputs like the course. For instance, the user types a course value 
+of "BSCS" instead of Bachelors of Science in Computer Science" these typing may confuse some of the user or the program itself whenever they want to know what course or display a specific 
+student enrolled in because there are some courses with the same acronyms.
