@@ -47,7 +47,6 @@ if __name__ == "__main__":
             choice = input("Enter your choice (1-6): ").strip()
             
             if choice == "1":
-                # Create or update student information
                 try:
                     name = input("Enter student name: ").strip()
                     course = input("Enter course program: ").strip()
@@ -58,7 +57,7 @@ if __name__ == "__main__":
                         continue
                     
                     if age < 0 or age > 120:
-                        print("Error: Please enter a valid age (0-120)!\n")
+                        print("Error: Please enter a valid age (0-30)!\n")
                         continue
                     
                     student = Student(name, course, age)
@@ -68,7 +67,6 @@ if __name__ == "__main__":
                     print("Error: Age must be a valid number!\n")
             
             elif choice == "2":
-                # Display student information
                 if student is not None:
                     print("\n=== Student Information ===\n")
                     student.displayStudentInfo()
@@ -77,7 +75,6 @@ if __name__ == "__main__":
                     print("Error: No student information available. Please create a student first!\n")
             
             elif choice == "3":
-                # Update student name
                 if student is not None:
                     try:
                         new_name = input("Enter new student name: ").strip()
@@ -92,7 +89,6 @@ if __name__ == "__main__":
                     print("Error: No student information available. Please create a student first!\n")
             
             elif choice == "4":
-                # Update student course
                 if student is not None:
                     try:
                         new_course = input("Enter new course program: ").strip()
@@ -107,7 +103,6 @@ if __name__ == "__main__":
                     print("Error: No student information available. Please create a student first!\n")
             
             elif choice == "5":
-                # Update student age
                 if student is not None:
                     try:
                         new_age = int(input("Enter new student age: "))
